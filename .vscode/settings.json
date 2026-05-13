@@ -1,0 +1,5 @@
+{
+  "terminal.integrated.env.linux": {
+    "PATH": "/home/rusty/.nvm/versions/node/v24.15.0/bin:${env:PATH}"
+  }
+}
